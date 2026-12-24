@@ -1,3 +1,48 @@
+=================== 0.1.1.6 ===================
+✦ Winter Hearth Festival!
+  - The new event shop is already in the game
+  - Fir trees: help them grow, bring winter magic, and decorate them with ornaments
+  - Winter Breath: collect magic across the map and make it back to the tree before the buff runs out. At 20 charges you can already earn tempusites — the longer the streak, the greater the reward
+  - Campfires: gather branches, keep the shared fire going, and earn rewards
+✦ Updated ambient sounds
+✦ Added footprints
+✦ Added snow on fur
+✦ Added player carrying
+✦ Added following other players
+✦ Added sleep modes (AFK)
+✦ Fixed the wind
+✦ Wind direction and strength now affect character movement
+✦ Reworked elemental chest mini-games
+✦ Character editor
+  - Horns!
+  - New appearance settings: paw proportions, neck length, horn parameters
+  - Separate skull eye color and a glitter gene branch
+  - Improved height inheritance, gene locking, and appearance reset
+  - New system for saving and resetting genetics directly through editing
+✦ Added F3 camera — a camera locked to the mouse
+✦ Smoother transitions between weather states, sounds, and lighting
+✦ Improved winter terrain coverage, grass lighting, and snow on trees
+✦ Tutorials and the Knowledge window
+✦ Character transfers between accounts: search and view transfers
+✦ Social menu on click
+✦ In chat, you can choose which names are shown — account or character names
+✦ /roll command
+✦ Ping is now shown in the UI
+✦ Fixes
+  - Biography saving and image uploads
+  - Ability to upload GIFs to biographies
+  - Position of the authorship button in the Wish Shop
+  - Various issues with launch, resources, textures, and physics
+✦ Performance
+  - Optimized world loading, vegetation, and collisions
+  - Asynchronous weather loading and resource reuse
+  - Optimized portraits, character previews, footprints, and effects
+  - Optional adaptive graphics setting
+✦ And much more
+
+And also...
+Someone has left some kind of contraption on the mountain...
+
 =================== 0.1.1.5 - fix ===================
 ✦ Fixed purchased storage persistence
 ✦ Minor UI fixes
